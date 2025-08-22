@@ -1,0 +1,21 @@
+/* Keyframes animations */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Animation classes */
+.animate-on-load {
+  opacity: 0;
+  animation: fadeUp 0.8s ease forwards;
+}
+
+.animate-on-scroll {
+  opacity: 0;
+}
